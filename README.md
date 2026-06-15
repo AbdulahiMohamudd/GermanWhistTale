@@ -1,0 +1,2 @@
+# GermanWhistTale
+German Whist Essentially

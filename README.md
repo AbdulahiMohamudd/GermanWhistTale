@@ -1,2 +1,2 @@
-# GermanWhistTale
+# SoulWhist
 German Whist Essentially
